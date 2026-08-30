@@ -1,2 +1,2 @@
-# Potential_Data_Analysis_Portfolio_Projects
-My potential data analysis portfolio projects.
+# Data Analyst Portfolio  
+* Turning raw data into clear, actionable insights—one project at a time. * 
