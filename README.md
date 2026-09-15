@@ -73,3 +73,8 @@ useful for decision-making.
 - Data visualization
 - Statistical analysis
 - Report writing
+
+## Contact
+Name: Chyle Akiyama  
+Email: chyle.akiyama@gmail.com  
+LinkedIn: https://www.linkedin.com/in/chyle-akiyama/
