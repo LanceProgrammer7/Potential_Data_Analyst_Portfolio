@@ -1,0 +1,84 @@
+# -------------------------
+# Secrets and credentials
+# -------------------------
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+credentials/
+secrets/
+config.local.*
+
+# -------------------------
+# Operating system files
+# -------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# -------------------------
+# Editors and IDEs
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# -------------------------
+# R
+# -------------------------
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# -------------------------
+# Data files
+# -------------------------
+data/raw/
+data/private/
+data/confidential/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# -------------------------
+# Generated files
+# -------------------------
+output/
+exports/
+reports/generated/
+figures/generated/
+tmp/
+temp/
+.cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# -------------------------
+# Large archives
+# -------------------------
+*.zip
+*.7z
+*.tar
+*.gz
