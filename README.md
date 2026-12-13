@@ -25,7 +25,7 @@ Key questions:
 - Which regions or categories performed best?
 - What areas may require further attention?
 
-[View project](https://github.com/users/LanceProgrammer7/projects/14/views/1)
+[View project](/sales-performance-analysis.md)
 ### 2. Customer Data Analysis
 Explored customer information to identify purchasing patterns and customer
 segments.
@@ -37,7 +37,7 @@ Key areas:
 - Customer retention
 - Segment comparisons
 
-[View project](https://github.com/users/LanceProgrammer7/projects/15/views/1)
+[View project](/customer-data-analysis.md)
 ### 3. Data Cleaning Project
 Cleaned and prepared a raw dataset for analysis.
 
@@ -48,7 +48,7 @@ Tasks completed:
 - Corrected inconsistent categories
 - Documented the cleaning process
 
-[View project](https://github.com/users/LanceProgrammer7/projects/16/views/1)
+[View project](/data-cleaning-project.md)
 ## Potential Key Findings
 Examples of findings from the projects include:
 - [Finding 1 supported by your analysis]
